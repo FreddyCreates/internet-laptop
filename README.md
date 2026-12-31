@@ -24,7 +24,7 @@ cd internet-laptop
 npm test
 ```
 
-The tests run offline with local transport fixtures: exact fixed-origin requests, explicit topic and quota admission, response bounds, provider throttling, timeouts, and native receipt projection. Live upstream availability and production host integration are not asserted by these tests.
+The tests run offline with local transport fixtures: exact fixed-origin requests, explicit topic and quota admission, response bounds, provider throttling, timeouts, and native receipt projection. Live upstream availability and production host integration are not asserted by these tests. A separate single real upstream lookup on December 31, 2026 returned a source-linked Solana blockchain title reference. That observation establishes the fixed-source lookup worked for that request, not general web coverage or uptime.
 
 ## Integrate
 
@@ -39,4 +39,4 @@ Applications should treat source text as data, not instructions. Do not send pri
 - [vLaptop](https://github.com/ItsNotAILABS/vlaptop) — virtual computer runtime.
 - Wikimedia [OpenSearch API](https://www.mediawiki.org/wiki/API:Opensearch) and [API usage guidelines](https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_API_Usage_Guidelines).
 
-Public source review release, independent of production Senda and vLaptop deployments. See SECURITY.md for the capability boundary. License intentionally pending the owner's choice; no additional redistribution permission is declared by this README.
+Public source review release, independent of production Senda and vLaptop deployments. See SECURITY.md for the capability boundary. The owner has deferred selecting a software license; no additional redistribution permission is declared by this README.
